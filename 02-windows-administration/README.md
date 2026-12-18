@@ -10,6 +10,8 @@ Practice Windows user management, access control, hardware diagnostics, and even
 
 ## 1. Local User Account Management
 
+### Screenshot
+![Local user accounts](screenshots/local-user-accounts.png)
 Created two local user accounts to simulate employee and IT administrator roles.
 
 | Username | Account Type |
@@ -69,6 +71,8 @@ Tasks performed:
 No visible device warning indicators were present.
 
 ## 4. Event Log Analysis
+### Screenshot
+![Event Viewer analysis](screenshots/event-viewer-10024.png)
 
 Opened Event Viewer using:
 
